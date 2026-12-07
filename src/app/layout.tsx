@@ -11,6 +11,9 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Portofolio Sulton",
   description: "Portofolio Sulton",
+  verification: {
+    google: "rO15OY05Ci358as",
+  },
 };
 
 export default function RootLayout({
