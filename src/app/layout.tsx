@@ -9,10 +9,16 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Portofolio Sulton",
-  description: "Portofolio Sulton",
+  title: "Portofolio M. Sultonun Naim | Web Developer",
+  description:
+    "Portofolio resmi M. Sultonun Naim — menampilkan proyek web development, aplikasi, dan karya digital.",
+  keywords: [
+    "M. Sultonun Naim",
+    "Sulton",
+    "Portofolio Sulton",
+    "Web Developer",
+  ],
 };
-
 export default function RootLayout({
   children,
 }: Readonly<{
